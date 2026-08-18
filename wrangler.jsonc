@@ -1,6 +1,6 @@
 {
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
-  "name": "11ty-personalsite",
+  "name": "blog",
   "compatibility_date": "2026-08-18",
   "workers_dev": false,
   "preview_urls": false,
