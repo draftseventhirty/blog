@@ -1,11 +1,11 @@
 ---
-title: music blog | draft730
+title: blog | draft730
 layout: blog-base.njk
 ---
 
 <div class="header-row">
   <img src="/assets/avatar.png" alt="avatar" width="75" height="75">
-  <h1>draft730's music blog</h1>
+  <h1>draft730's blog</h1>
 </div>
 
 _experimental music reviews and more_
