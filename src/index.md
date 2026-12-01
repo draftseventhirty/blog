@@ -8,7 +8,7 @@ layout: blog-base.njk
   <h1>draft730's music blog</h1>
 </div>
 
-*experimental music reviews*
+_experimental music reviews and more_
 
 <ul>
 {%- for post in collections.post reversed -%}
